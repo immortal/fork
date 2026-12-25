@@ -1,3 +1,12 @@
+## 0.12.1
+
+### Improved
+* Remove the `homepage` package field, which repeated the `documentation` URL
+  and made Cargo warn that it is redundant.
+* Refresh the lockfile: `libc` moves from 0.2.191 to 0.2.192 and the
+  development dependency `os_pipe` from 1.2.3 to 1.2.4. The version
+  requirements and the library code are unchanged.
+
 ## 0.12.0
 
 ### Documentation
